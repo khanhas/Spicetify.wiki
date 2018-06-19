@@ -51,7 +51,7 @@ In script, you can use my functions and objects below to control player, get inf
 `.getThumbDown` | () |  Return track thumbdown state (`true`/`false`).
 `.addEventListener` | (*type*, *callback*) | Register a *type* listener on `chrome.player`. *callback* has to be a function.
 `.removeEventListener` | (*type*, *callback*) | Unregister added event *type* listener.
-`.dispatchEvent` | (*event*) | Dispatches an event at `chrome.player`. *event* has to be created by [Event constructor](https://developer.mozilla.org/en-US/docs/Web/API/Event/Event). `chrome.player` always dispatch an event with `"songchange"` type on default whenever player changes track.
+`.dispatchEvent` | (*event*) | Dispatches an event at `chrome.player`. *event* has to be created by [Event constructor](https://developer.mozilla.org/en-US/docs/Web/API/Event/Event). `Spicetify.Player` always dispatch an event with `"songchange"` type on default whenever player changes track.
 
 ### Objects:
 Name | Description
