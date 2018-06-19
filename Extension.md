@@ -17,9 +17,10 @@ Because every script is running in same enviroment so your variables/functions m
 ```
 
 In script, you can use my functions and objects below to control player, get information:
-### `chrome.player` functions
-`chrome.player` | Param | Description
+### `Spicetify.Player` functions and objects
+`Spicetify.Player` | Param | Description
 ---|---|---
+`.data` | | An object contains current track data like uri, track name, artist, album, cover image uri, ...
 `.seek` | (*position*) | Seek track to *position*. *position* can be percentage (0 to 1) or milisecond
 `.getProgressMs` | () | Return elapsed duration in milisecond.
 `.getProgressPercent` | () | Return elapsed duration in percentage (0 to 1).
@@ -42,8 +43,8 @@ In script, you can use my functions and objects below to control player, get inf
 `.getShuffle` | () | Return current shuffle state (`true`/`false`).
 `.setShuffle` | (*boolean*) | Set shuffle state to `true` or `false`.
 `.toggleRepeat` | () | Toggle No repeat/Repeat all/Repeat one.
-`.getShuffle` | () | Return current shuffle state (No repeat = `0`/Repeat all = `1`/Repeat one = `2`).
-`.setShuffle` | (mode) | Set repeat mode `0` or `1` or `2`.
+`.getRepeat` | () | Return current shuffle state (No repeat = `0`/Repeat all = `1`/Repeat one = `2`).
+`.setRepeat` | (mode) | Set repeat mode `0` or `1` or `2`.
 `.thumbUp` | () | Thumbup current track.
 `.thumbDown` | () | Thumbdown current track.
 `.getThumbUp` | () | Return track thumbup state (`true`/`false`).
@@ -55,15 +56,15 @@ In script, you can use my functions and objects below to control player, get inf
 ### Objects:
 Name | Description
 --- | ---
-`chrome.playerData` | Return current track data like uri, track name, artist, album, cover image uri, ...
-`chrome.queue` | Return current queuing tracks and history.
-`chrome.cosmosAPI` | Spotify cosmos API
-`chrome.bridgeAPI` | Spotify Bridge API
+`Spicetify.Queue` | Return current queuing tracks and history.
+`Spicetify.CosmosAPI` | Spotify cosmos API
+`Spicetify.BridgeAPI` | Spotify Bridge API
+`Spicetify.PlaybackControl | Play a track/album/episode/show/playlist immediately
 
 ### Functions:
 Name | Param | Description
 --- | --- | ---
-`chrome.getAudioData` | (*callback*[, *uri*]) | Return current song audio data to *payload* and call *callback*(*payload*). You can specify a song *uri* to get that song audio data instead of current one.
-`chrome.addToQueue` | (*uri*, *callback*) | Add *uri* to queue. Only track, album, espisode URI types are valid. 
-`chrome.removeFromQueue` | (*uri*, *callback*) | Remove *uri* from queue. Only track, album, espisode URI types are valid. 
-`chrome.showNotification` | (*text*) | Show *text* as a notification bubble in bottom of client.
+`Spicetify.getAudioData` | (*callback*[, *uri*]) | Return current song audio data to *payload* and call *callback*(*payload*). You can specify a song *uri* to get that song audio data instead of current one.
+`Spicetify.addToQueue` | (*uri*, *callback*) | Add *uri* to queue. Only track, album, espisode URI types are valid. 
+`Spicetify.removeFromQueue` | (*uri*, *callback*) | Remove *uri* from queue. Only track, album, espisode URI types are valid. 
+`Spicetify.showNotification` | (*text*) | Show *text* as a notification bubble in bottom of client.
