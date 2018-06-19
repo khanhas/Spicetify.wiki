@@ -59,7 +59,7 @@ Name | Description
 `Spicetify.Queue` | Return current queuing tracks and history.
 `Spicetify.CosmosAPI` | Spotify cosmos API
 `Spicetify.BridgeAPI` | Spotify Bridge API
-`Spicetify.PlaybackControl | Play a track/album/episode/show/playlist immediately
+`Spicetify.PlaybackControl` | Play a track/album/episode/show/playlist immediately
 
 ### Functions:
 Name | Param | Description
